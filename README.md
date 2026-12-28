@@ -1,4 +1,4 @@
-# 🎤 Interview AI
+# Interview AI
 
 An AI-powered interview trainer using **Whisper** for audio transcription and **Groq** for evaluation.
 
@@ -26,8 +26,8 @@ An AI-powered interview trainer using **Whisper** for audio transcription and **
 ## Local Setup
 ```bash
 1. Clone the repo:
-git clone https://github.com/yourusername/interview-ai.git
-cd interview-ai
+git clone https://github.com/AdithyaAR1/Interview-AI.git
+cd Interview-AI
 
 2. Create a virtual environment:
 python -m venv venv
